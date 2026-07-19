@@ -1,0 +1,376 @@
+ 
+ *{
+    margin: 0;
+ }
+
+
+
+
+
+
+ 
+ 
+ 
+ body{
+   
+    font-family: "Montserrat",sans-serif;
+    background-color: #fff
+
+}
+
+
+
+.start{
+        background-color: rgb(71,97,255);
+        color:white;
+        display: flex;
+        flex-direction: row;
+        gap: 460px;
+}
+.start h1{
+    margin-left: 110px;
+}
+
+
+
+.info {
+    display: inline-block;
+    display: flex;
+    flex-direction:row ;
+    flex-wrap: nowrap;
+    gap:20px ;
+    align-items: center;
+
+}
+.info i{
+    margin-right: 10px;
+}
+/*start div end*/
+/*nav start*/
+
+nav{
+    font-size: 20px;
+    font-weight: 400;
+
+ 
+}
+nav ul{
+    gap: 30px;
+}
+
+.item1{
+    background-image: url(../image/carousel-1.jpg);
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+.item2{
+    background-image: url(../image/carousel-2.jpg);
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+.cap1{
+    position: absolute;
+    right:100%;
+    bottom: 10%;
+    left: -17%;
+    top: 0%;
+
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: #fff;
+    
+    
+    }
+    .cap2{
+        position: absolute;
+        right:0%;
+        bottom: 10%;
+        left: 30%;
+        top: 0%;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        color: #fff;
+        
+        
+        
+        }
+        .cap2 p{
+            margin-left: 250px;
+        }
+        nav .nav-link:hover {
+            color:blue
+        }
+        nav .nav-link:active {
+            color:rgb(125, 125, 208)
+        }
+        .dropdown-menu .dropdown-item::selection{
+            background-color: blue;
+        }
+  
+        
+     .card{
+       
+        height: 300px;
+        margin-right: 2px;
+     }
+     .card img{
+    margin-top: 40px;
+    margin-left: 40px;
+    margin-bottom: 25px;
+
+     }
+     .card p{
+        margin-left: 40px;
+        margin-top:20px;
+        margin-bottom: 54px;
+     }
+     .card h4{
+        margin-left: 40px;
+        font-size: 20px;
+     }
+.card-parent{
+    width: 100%;
+   
+    padding-top: 100px;
+   
+
+}
+   .style-card {
+  
+    background-color: rgb(250, 250, 250);
+   }
+
+   .video{
+    background-color: rgb(250, 250, 250);
+    margin-top: 0px;
+    position: relative;
+
+
+
+   }
+ 
+   .video iframe{
+    width: 85%;
+    margin-right: 100px;
+    margin-left: 100px;
+    height: 750px;
+    margin-top: 100px;
+ 
+
+  }
+   .video-card{
+display: flex;
+justify-content: space-between;
+margin-left: 40px;
+margin-right: 40px;
+   }
+   .video-card h5{
+    margin-top: 20px;
+    margin-bottom: 20px;
+   }
+   
+   .about{
+    width: 630px;
+
+    background-color: #fff;
+    position: absolute;
+    top: 150px;
+    right: 150px;
+    border-radius: 20px
+   }
+   .about h3 {
+    margin-left: 40px;
+    margin-top: 50px;
+    font-size: 22px;
+    color:rgb(71,97,255);
+   }
+   .about h1{
+    margin-top: 40px;
+    margin-left: 50px;
+   }
+ .about button{
+    margin-left: 45px;
+    margin-top: 40px;
+    margin-bottom: 55px;
+ }
+ .container {
+    position: relative;
+  }
+  .servece-cart{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: rgb(250, 250, 250);
+    margin-inline: 100px;
+}
+.cart{
+
+   
+  background-color: #fff;
+    height: 290px;
+    margin-bottom: 30px;
+
+  
+
+}
+.cart img{
+    margin-top: 40px ;
+    margin-bottom: 30px;
+    
+  
+}
+.cart h5{
+    margin-bottom: 20px;
+
+}
+.servece{
+    text-align: center;
+  background-color: rgb(250, 250, 250);
+}
+.servece h1 {
+    margin-top: 5px;
+    margin-bottom: 50px;
+}
+.project{
+    margin-inline: 100px;
+}
+.project a {
+    text-decoration: none;
+    color: black;
+  margin-top: 20px;
+    margin-left: 25px;
+}
+.project p{
+    margin-left: 25px;
+    margin-top: 30px;
+padding-bottom: 40px;
+}
+.project image{
+    width: 400px;
+    height: 290px;
+  
+
+}
+
+.item{
+    width: 400px;
+    padding-top: 10px;
+    padding-bottom: 40px;
+    border-radius: 10px;
+
+    background-color: #fff;
+
+}
+.qute{
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    margin-inline:120px;
+    
+}
+.form{
+    width: 45%;
+}
+.team-member{
+    background-color: rgb(250, 250, 250); 
+    text-align: center;
+    margin-inline: 100px;
+
+}
+.team-member img{
+    width: 290px;
+    height: 350px;
+
+  
+}
+.Client{
+    margin-inline: 100px;
+
+
+}
+.Client img{
+  margin-top: 30px;
+  margin-bottom: 30px;
+  margin-left: 50px;
+  
+ 
+
+}
+.tele{
+    width: 200px;
+    height: 40px;
+    border: 1px solid;
+    border-radius: 10px;
+}
+.form input{
+margin-bottom: 15px;
+}
+.form h3{
+    margin-bottom: 20px;
+}
+.form input[type="submit"]{
+    background-color: blue;
+    width: 100%;
+    height: 40px;
+    border-radius: 10px;
+    color: #fff;
+    margin-top: 15px;
+}
+.footer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  
+  padding-inline: 100px;
+   padding-top: 100px;
+    padding-bottom: 100px;
+    background-color: rgb(24, 20, 41);
+    color: white;
+}
+.footer h3{
+    margin-bottom: 20px;
+}
+.footer>div{
+    margin-bottom: 50px;
+   
+}
+.icon div{
+  
+    margin-bottom: 10px;
+}
+.link a{
+    text-decoration: none;
+    display: block;
+    color: #fff;
+}
+.item p{
+    margin-inline: 30px;
+}
+.item h5{
+    margin-inline: 30px;
+    color: blue;
+}
+.item h4{
+    margin-inline: 30px;
+}
+.team{
+    text-align: center;
+    padding-top: 100px;
+}
+.team h5{
+    color:blue;
+}
+.team h1{
+   margin-bottom: 40px ;
+}
+.prsone h5 {
+    margin-top: 20px;
+
+}
+.prsone p{
+    color: blue;
+    margin-top: 10px;
+}
